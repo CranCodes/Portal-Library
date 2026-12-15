@@ -7,7 +7,7 @@ this ui library is based on the portal sandbox script i made, it may not look ex
 Upload `UILibrary.lua` to your GitHub repo, then load it with its raw link:
 
 ```lua
-local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/UILibrary.lua"))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/CranCodes/Portal-Library/refs/heads/main/main.lua"))()
 ```
 
 ## Quick start
