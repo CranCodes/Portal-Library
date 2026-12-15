@@ -1,19 +1,3 @@
---[[
-	UILibrary  -  a small, single-file Roblox GUI library (Luau)
-
-	Look: dark window, title bar with minimize/close, tabs, sliding switches,
-	big ON/OFF toggle buttons, selectable lists, and a UIScale that shrinks the
-	window on small screens.
-
-	Usage:
-		local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOU/REPO/main/UILibrary.lua"))()
-		local Window = Library:CreateWindow({ Title = "My GUI" })
-		local Tab = Window:AddTab("Main")
-		Tab:AddSwitch({ Text = "Auto Farm", Callback = function(on) print(on) end })
-
-	See README.md for every element and option.
-]]
-
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 local TweenService = game:GetService("TweenService")
