@@ -1,6 +1,6 @@
-# UILibrary
+# UI Library
 
-A small, single-file Roblox GUI library (Luau). Dark window, draggable title bar with minimize/close, tabs, sliding switches, big ON/OFF toggle buttons, selectable lists, sliders, dropdowns, columns and notifications. The window shrinks automatically on small screens (mobile).
+this ui library is based on the portal sandbox script i made, it may not look exactly the same but itll do!
 
 ## Install
 
